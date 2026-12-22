@@ -1,0 +1,17 @@
+# Сборка .NET
+bin/
+obj/
+artifacts/
+*.nupkg
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.DotSettings.user
+
+# JetBrains / Rider
+.idea/
+
+# Прочее
+*.log
